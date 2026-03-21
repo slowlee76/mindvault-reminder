@@ -38,9 +38,7 @@ console.log("Bildirim gönderildi:",ev.title);
 check();
 setInterval(check,20*60*1000);
 
-const http=require("http");
+import http from"http";
 http.createServer((req,res)=>res.end("MindVault Reminder çalışıyor!")).listen(process.env.PORT||3000);
-[02:50, 21.03.2026] Tolga Ece: Harika! Şimdi bir dosya daha oluşturacağız. Yeni dosya ikonuna bas, adı:
-package.json
 İçine şunu yapıştır:
 {"name":"mindvault-reminder","version":"1.0.0","main":"index.js","scripts":{"start":"node index.js"}}
