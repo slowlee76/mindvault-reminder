@@ -1,4 +1,4 @@
-[02:47, 21.03.2026] Tolga Ece: const https=require("https");
+[02:47, 21.03.2026] Tolga Ece: 
 const TELEGRAM_TOKEN=process.env.TELEGRAM_TOKEN;
 const TELEGRAM_CHAT_ID=process.env.TELEGRAM_CHAT_ID;
 const SUPABASE_URL=process.env.SUPABASE_URL;
