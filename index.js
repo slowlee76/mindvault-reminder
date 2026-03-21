@@ -10,12 +10,15 @@ async function getEvents(){
   const res=await fetch(${SUPABASE_URL}/rest/v1/events?select=*&notified=eq.false,{headers:{"apikey":SUPABASE_KEY,"Authorization":Bearer ${SUPABASE_KEY}}});
   return res.json();
 }
+
 async function markNotified(id){
   await fetch(${SUPABASE_URL}/rest/v1/events?id=eq.${id},{method:"PATCH",headers:{"apikey":SUPABASE_KEY,"Authorization":Bearer ${SUPABASE_KEY},"Content-Type":"application/json"},body:JSON.stringify({notified:true})});
 }
+
 async function sendTelegram(text){
   await fetch(https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({chat_id:TELEGRAM_CHAT_ID,text,parse_mode:"HTML"})});
 }
+
 async function check(){
   console.log("Kontrol ediliyor...",new Date().toISOString());
   try{
